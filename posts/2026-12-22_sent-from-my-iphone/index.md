@@ -4,7 +4,7 @@ date: '2026-12-22'
 slug: sent-from-my-iphone
 ---
 
-This entire post was Sent from my iPhone.
+This entire post was _Sent from my iPhone_.
 
 Including:
 
