@@ -1,4 +1,8 @@
-# Sent from my iPhone
+---
+title: Sent from my iPhone
+date: '2026-12-22'
+slug: sent-from-my-iphone
+---
 
 This entire post was Sent from my iPhone.
 
