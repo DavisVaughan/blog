@@ -44,7 +44,7 @@ Rex makes it incredibly simple to drop into a terminal on your machine (more on 
 
 And the GitHub mobile app is surprisingly not complete garbage. In particular, I've had great success with letting an agent open a PR, using GitHub mobile’s diff viewer to add inline comments, and then invoking a `/gh-address-review` skill of mine to let an agent address all of my review comments at once.
 
-But you what still sucks from mobile? Writing!
+But you know what still sucks from mobile? Writing!
 
 ## Mobile writing
 
