@@ -169,3 +169,7 @@ Luckily, Macs ship with a native CLI tool for this, `caffeinate`. Caffeinate kee
 So when I want to work like this, I run `caffeinate -ims` in a terminal and just leave it.
 
 Hilariously, Rex of course lets me track this terminal from my phone too. So if I decide I’d like to let my computer sleep, I can just close that terminal from Rex.
+
+## A Rex feature request
+
+Rex recently (like yesterday) launched non-terminal blocks with a demo [on YouTube](https://www.youtube.com/watch?v=0alUVbKHQbw). Once GUI blocks are allowed, I bet someone out there could create a killer WYSIWYG markdown editor directly within a Rex block. That would take Obsidian completely out of the picture since I'd be editing through a peer-to-peer connection straight to my Mac. Now _that_ would be cool!
